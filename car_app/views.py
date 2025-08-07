@@ -29,8 +29,8 @@ manufacturers = [
 
 model_car = [
     'focus', 'accord', 'x5', 'elantra', 'ilx', 'navigator',
-    'cherokee', 'altima', 'soul', 'escalade esv',
-    'navigator i select', 'q60', 'ilx premium pkg', 'q8', 'corolla'
+    'cherokee', 'altima',
+     'q60', 'ilx premium pkg', 'q8', 'corolla'
 ]
 
 conditions = [
@@ -39,7 +39,7 @@ conditions = [
 
 cylinders_list = [
     '3 cylinders', '4 cylinders', '5 cylinders',
-    '6 cylinders', '8 cylinders', '10 cylinders'
+    '6 cylinders', '8 cylinders'
 ]
 
 fuel_types = [
